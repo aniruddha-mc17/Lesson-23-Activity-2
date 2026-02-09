@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Javascript Join and Pop</title>
+</head>
+<body>
+    <h1>Javascript Join and Pop</h1>
+    <p>Join and Pop are two array methods in JavaScript that allow you to manipulate arrays in different ways.</p> 
+    <p id="myfirstjoin"></p>
+    <p id="myfirstpop"></p>
+    <p id="mysecondpop"></p>
+    <script>
+        var fruits = ["Banana", "Orange", "Apple", "Mango"];   
+        document.getElementById("myfirstjoin").innerHTML = fruits.join(" * ");
+        document.getElementById("myfirstpop").innerHTML = fruits; fruits.pop();
+        document.getElementById("mysecondpop").innerHTML = fruits;
+    </script>
+</body>
+</html>
